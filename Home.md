@@ -6,7 +6,10 @@ Abram Fouts | Chris Toner | Arturo Espino | Dennis Sorokin
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This git page features the PSU ECE 411 project for Fall '19: Model Landing Gear. This project features a fully functioning landing gear system for a model toy plane. It utilizes a designed PCB with Arduino IDE code, LEGO toy wheels, three servo motors, and a step by step design process.
+This git page features the PSU ECE 411 project for Fall '19: Model Landing Gear. 
+This project features a fully functioning landing gear system for a model toy plane. 
+It utilizes a designed PCB with Arduino IDE code, LEGO toy wheels, 
+three servo motors, and a step by step design process.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
